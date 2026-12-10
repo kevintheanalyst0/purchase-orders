@@ -1,0 +1,14 @@
+{
+  "name": "purchase-orders",
+  "version": "0.1.0",
+  "description": "Pedido a proveedores listo: suggested purchase orders per supplier from recent sales and current stock, in the browser.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "make-sample": "node tools/make-sample.mjs",
+    "serve": "KIT_SERVE_ROOT=. node kit/tools/serve.mjs 4199",
+    "browser-test": "KIT_SERVE_ROOT=. node kit/tools/browser-test.mjs /app/selftest.html",
+    "shots": "KIT_SERVE_ROOT=. node tools/screenshots.mjs"
+  }
+}

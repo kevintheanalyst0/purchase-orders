@@ -1,0 +1,182 @@
+{
+ "today": "2026-11-15",
+ "products": {
+  "Arroz 1 kg": {
+   "supplier": "Granos y Más de Occidente",
+   "qty": 36,
+   "amount": 1142.28
+  },
+  "Aceite 1 L": {
+   "supplier": "Alimentos Aurora del Bajío",
+   "qty": 48,
+   "amount": 834.24
+  },
+  "Detergente 1 kg": {
+   "supplier": "Higiene Total y Asociados",
+   "qty": 48,
+   "amount": 892.32
+  },
+  "Esponjas 3 pzas": {
+   "supplier": "Química Limpia del Centro",
+   "qty": 18,
+   "amount": 1469.52
+  },
+  "Agua 1.5 L": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 54,
+   "amount": 1946.16
+  },
+  "Pinzas universales": {
+   "supplier": "Ferretera Montaña",
+   "qty": 48,
+   "amount": 9876.48
+  },
+  "Café soluble 200 g": {
+   "supplier": "Alimentos Aurora del Bajío",
+   "qty": 66,
+   "amount": 4090.68
+  },
+  "Lentejas 500 g": {
+   "supplier": "Alimentos Aurora del Bajío",
+   "qty": 30,
+   "amount": 756.6
+  },
+  "Bolsas de basura": {
+   "supplier": "Higiene Total y Asociados",
+   "qty": 24,
+   "amount": 1376.16
+  },
+  "Bebida isotónica 600 ml": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 24,
+   "amount": 958.08
+  },
+  "Lápiz HB caja": {
+   "supplier": "Papelera Los Reyes",
+   "qty": 60,
+   "amount": 7173.6
+  },
+  "Pegamento 120 g": {
+   "supplier": "Papelera Los Reyes",
+   "qty": 72,
+   "amount": 1347.84
+  },
+  "Cinta adhesiva": {
+   "supplier": "Papelera Los Reyes",
+   "qty": 48,
+   "amount": 3027.36
+  },
+  "Brocha 3 in": {
+   "supplier": "Ferretera Montaña",
+   "qty": 18,
+   "amount": 575.28
+  },
+  "Sal 1 kg": {
+   "supplier": "Granos y Más de Occidente",
+   "qty": 48,
+   "amount": 2068.8
+  },
+  "Suavizante 850 ml": {
+   "supplier": "Química Limpia del Centro",
+   "qty": 12,
+   "amount": 497.64
+  },
+  "Jabón de barra": {
+   "supplier": "Higiene Total y Asociados",
+   "qty": 96,
+   "amount": 3138.24
+  },
+  "Limpiador multiusos": {
+   "supplier": "Higiene Total y Asociados",
+   "qty": 78,
+   "amount": 5076.24
+  },
+  "Energizante 473 ml": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 96,
+   "amount": 1582.08
+  },
+  "Agua mineral 600 ml": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 108,
+   "amount": 2803.68
+  },
+  "Leche deslactosada 1 L": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 60,
+   "amount": 1246.8
+  },
+  "Yogurt bebible 1 L": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 48,
+   "amount": 552.48
+  },
+  "Jugo de manzana 1 L": {
+   "supplier": "Bebidas Cumbre",
+   "qty": 24,
+   "amount": 800.4
+  },
+  "Hojas blancas 500": {
+   "supplier": "Papelera Los Reyes",
+   "qty": 48,
+   "amount": 1748.16
+  },
+  "Engrapadora": {
+   "supplier": "Papelera Los Reyes",
+   "qty": 24,
+   "amount": 2640.96
+  },
+  "Desarmador set": {
+   "supplier": "Ferretera Montaña",
+   "qty": 48,
+   "amount": 9687.36
+  },
+  "Azúcar 2 kg": {
+   "supplier": "Granos y Más de Occidente",
+   "qty": 48,
+   "amount": 2935.2
+  },
+  "Marcatextos 4 pzas": {
+   "supplier": "Papelera Los Reyes",
+   "qty": 48,
+   "amount": 350.88
+  }
+ },
+ "suppliers": {
+  "Granos y Más de Occidente": {
+   "total": 6146.28,
+   "lines": 3,
+   "shortfall": 0
+  },
+  "Alimentos Aurora del Bajío": {
+   "total": 5681.52,
+   "lines": 3,
+   "shortfall": 0
+  },
+  "Higiene Total y Asociados": {
+   "total": 10482.96,
+   "lines": 4,
+   "shortfall": 0
+  },
+  "Química Limpia del Centro": {
+   "total": 1967.16,
+   "lines": 2,
+   "shortfall": 532.84
+  },
+  "Bebidas Cumbre": {
+   "total": 9889.68,
+   "lines": 7,
+   "shortfall": 0
+  },
+  "Ferretera Montaña": {
+   "total": 20139.12,
+   "lines": 3,
+   "shortfall": 0
+  },
+  "Papelera Los Reyes": {
+   "total": 16288.8,
+   "lines": 6,
+   "shortfall": 0
+  }
+ }
+}
